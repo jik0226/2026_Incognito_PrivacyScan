@@ -15,7 +15,7 @@
 INC0GNITO 2026 아이디어톤 본선 최우수상 · 2026.05.08 · 고려대학교 정운오IT교양관
 
 <details>
-<summary>상장 실물 보기 <em>(임시 — 추후 운영진 PDF 원본으로 교체 예정)</em></summary>
+<summary>상장 실물 보기</summary>
 
 <br>
 
